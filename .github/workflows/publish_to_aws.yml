@@ -9,9 +9,9 @@ on:
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
-
+    container:
+      image: node:26-alpine
     strategy:
       matrix:
         node-version: [26.x]
