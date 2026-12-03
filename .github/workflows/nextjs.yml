@@ -51,8 +51,10 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: "26.6.6"
+          node-version: "26.13.0"
           cache: ${{ steps.detect-package-manager.outputs.manager }}
+      - run: npm ci
+      - run: npm test
       - name: Setup Pages
         uses: actions/configure-pages@v6
         with:
