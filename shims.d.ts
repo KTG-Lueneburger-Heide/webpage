@@ -33,6 +33,13 @@ declare module '*/vorstand.yaml' {
   export default data;
 }
 
+declare module '*/trainingszeiten.yaml' {
+  import type { Trainingszeit } from '@/data/datatypes';
+  const data : Trainingszeit[];
+
+  export default data;
+}
+
 declare module '*.yaml' {
   const json: any;
   export default json;
