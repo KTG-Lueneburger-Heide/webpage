@@ -46,14 +46,6 @@
   geschlect: Weiblich
   addresse: Rämenweg, 21423, Winsen/Luhe
 
-- trainingstyp: Gerätturnen „Happy Colours“
-  trainingstag: Freitag
-  trainingszeit: 18:00 - 20:00
-  ort: Sporthalle Luhe-Gymnasium
-  altersklasse: ab 6 Jahre
-  geschlect: Weiblich
-  addresse: Rämenweg, 21423, Winsen/Luhe
-
 - trainingstyp: Kunstturnen Mädchen fortgeschritten   
   trainingstag: Samstag
   trainingszeit: 8:45 - 11:00
@@ -78,3 +70,10 @@
   geschlect: Weiblich
   addresse: Bürgerweide 7a, 21423 Winsen/Luhe
   
+- trainingstyp: Kunstturnen Erwachsene
+  trainingstag: Samstag
+  trainingszeit: 13.30 - 15:00
+  ort: Sporthalle WinArena (nach Verfügbarkeit)
+  altersklasse: offen
+  geschlect: Weiblich
+  addresse: Bürgerweide 7a, 21423 Winsen/Luhe
