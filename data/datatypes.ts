@@ -27,6 +27,16 @@ export type Trainer = {
   image?: string
 }
 
+export type Trainingszeiten = {
+  trainingstyp: string,
+  trainingstag: string,
+  trainingszeit: string,
+  ort: string,
+  geschlect: string,
+  addresse: string
+}
+
+
 export type Vorstand = {
   name: string,
   image?: string,

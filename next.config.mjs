@@ -1,19 +1,20 @@
 /** @type {import('next').NextConfig} */
 
 const nextConfig = {
-  webpack: (config) => {
-    config.module.rules.push({
-      test: /\.ya?ml$/,
-      use: 'yaml-loader'
-    })
-    
-    return config
+  allowedDevOrigins: ['172.21.25.25'],
+  images: { unoptimized: true },
+  turbopack: {
+    rules: {
+      '*.{yaml,yml}': {
+        loaders: ['yaml-loader'],
+        as: '*.js',
+      },
+    },
   },
   output: 'export',
   distDir: 'dist',
-  images: { 
-    unoptimized: true 
-  }
 };
+
+  
 
 export default nextConfig;

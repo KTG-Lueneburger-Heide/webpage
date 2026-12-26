@@ -1,7 +1,7 @@
 - name: Birgit Kruse
-  image: /images/people/kruse_birgit.png
+  image: /images/people/birgit.kruse.jpg
   text: |
-    Trainerin A Gerätturnen weiblich
+    Trainerin Gerätturnen weiblich
     - Gesundheitsmanagerin (B.A.)  
     - Cardiofitnesstrainerin
     - Entspannungstrainerin
@@ -12,12 +12,9 @@
   - AK 10
 
 - name: Annika Rücker
-  image: /images/people/ruecker_annika.png
+  image: /images/people/anni.ruecker.jpg
   text: |
-    Trainerin B Gerätturnen weiblich
-    
-    ### Trainingsschwerpunkte
-
+    Trainerin Gerätturnen weiblich
     - Kür Spitze
     - Kür modifiziert
   license: B
@@ -25,97 +22,83 @@
   - LK
   - Kür
 
+- name: Lisa Müller
+  text: |
+    Trainerin Gerätturnen weiblich
+    - Nachwuchs
+  license: B
+  image: /images/people/lisa.mueller.jpg
+  teams:
+  - AK 6
+  - LZ
+
 - name: Christina Kruse
   image: /images/people/kruse_christina_2.png
   text: |
-    Trainerin B Gerätturnen weiblich
-
-    ### Trainingsschwerpunkt
-    
-    Choreographie
+    Trainerin Gerätturnen weiblich
+    - Choreographie
   license: B
   teams:
   - LZ
 
-- name: Lisa Müller
-  text: |
-    Trainerin B Gerätturnen weiblich
-
-    ### Trainingsschwerpunkt
-    
-    Nachwuchs
-  license: B
-  image: /images/people/placeholder-female-transparent.png
-  teams:
-  - AK 6
-
 - name: Bianca Kaisik
   license: C
   text: |
-    Trainerin C Gerätturnen weiblich
-
-    ### Trainingsschwerpunkt
-    
-    Breitensport "Happy Colors"
+    Trainerin Gerätturnen weiblich
+    - Breitensport "Happy Colors"
 
   image: /images/people/placeholder-female-transparent.png
   teams: 
     - HC
 
 - name: Nora Niblett
-  image: /images/people/niblett_nora.png
+  image: /images/people/nora.niblett.jpg
   license: C
   text:
-    Trainerin C Gerätturnen weiblich
+    Trainerin Gerätturnen weiblich
 
 - name: Fiona Brügge
-  image: /images/people/brügge_fiona.png
+  image: /images/people/fiona.bruegge.jpg
   license: C
   text:
-    Trainerin C Gerätturnen weiblich
+    Trainerin Gerätturnen weiblich
 
 - name: Lisa Plaspohl
-  image: /images/people/plaspohl_lisa.png
+  image: /images/people/lisa.plaspohl.jpg
   license: C
   text: 
     Trainerin C Gerätturnen weiblich
 
 - name: Tetiana Plaspohl
-  image: /images/people/placeholder-female-transparent.png
+  image: /images/people/tetiana.plaspohl.jpg
   license: C
   text: |
-    Trainerin C Gerätturnen weiblich
-    
-    ### Trainingsschwerpunkt
-    
-    Nachwuchs 
+    Trainerin Gerätturnen weiblich
+    - Nachwuchs 
 
 - name: Johanna Kaisik
   image: /images/people/placeholder-female-transparent.png
   text: |
     Übungsleiterin
-
-    ### Trainingsschwerpunkt
-    
-    Breitensport "Happy Colors"
-
+    - Breitensport "Happy Colors"
   teams: 
     - HC
 
 - name: Wencke Böttcher
   text: |
     Übungsleiterin
-
-    ### Trainingsschwerpunkt
-    
-    Breitensport "Happy Colors"
-    
-  image: /images/people/placeholder-female-transparent.png
+    - Breitensport "Happy Colors"
+  image: /images/people/wenke.boetthcher.jpg
   teams: 
     - HC
 
 - name: Lilly Dittmann
-  image: /images/people/dittmann_lilly.png
+  image: /images/people/lilly.dittmann.jpg
+  text: |
+    Trainingsunterstützung
+
+- name: Jenny
+  image: /images/people/jenny.jpg
   text: |
     Trainingsunterstützung
 
@@ -123,8 +106,3 @@
   image: /images/people/placeholder-female-transparent.png
   text: |
     Trainingsunterstützung
-
-# - name: Alina Borisova
-#   image: /images/people/borisova_alina.png
-#   text: |
-#     Trainingsunterstützung
