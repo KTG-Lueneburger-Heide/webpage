@@ -24,15 +24,11 @@ export default function JoinPage() {
       
       <p>E-Mail: info@ktg-lueneburger-heide.de</p>
 
-      <h3 className="text-lg font-bold mt-10 mb-2">Satzung</h3>
-
-      Die Satzung des Vereins kann <Link className="underline underline-offset-2" href="/docs/20240724_Satzung_KTG_Final.pdf">hier heruntergeladen</Link> werden.
-
       <h3 className="text-lg font-bold mt-10 mb-2">Internetauftritt</h3>
 
       <h4 className="font-bold mt-3 mb-2 text-oxford-blue-200">Informationen i.S.v. § 5 DDG</h4>
-      <p>Die KTG Lüneburger Heide wird satzungsgemäß vertreten durch den Vorstand. Der Vorstand wird vertreten durch ihre Vorsitzende, Kristina von Tronchin.</p>
-      <p>Geschäftsführung: Antje Kramer</p>
+      <p>Die KTG Lüneburger Heide wird satzungsgemäß vertreten durch den Vorstand. Der Vorstand wird vertreten durch ihren Vorsitzenden, Michail Saatmann.</p>
+      <p>Geschäftsführung: </p>
 
       <h4 className="font-bold mt-5 mb-2 text-oxford-blue-200">Technische Umsetzung/Gestaltung</h4>
       Die Webseite wurde 2024 von Denis Kramer erstellt.

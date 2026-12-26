@@ -26,6 +26,14 @@ declare module '*/trainer.yaml' {
   export default data;
 }
 
+
+declare module '*/trainingszeite.yaml' {
+  import type { Zeiten } from '@/data/datatypes';
+  const data : Zeiten[];
+
+  export default data;
+}
+
 declare module '*/vorstand.yaml' {
   import type { Vorstand } from '@/data/datatypes';
   const data : Vorstand [];
