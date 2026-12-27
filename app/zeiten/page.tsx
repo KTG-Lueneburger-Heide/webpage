@@ -60,6 +60,12 @@ export default function ZeitenPage() {
     return (indexA === -1 ? 99 : indexA) - (indexB === -1 ? 99 : indexB);
   });
 
+  // Google Maps Routen-URL generieren
+  const getGoogleMapsRouteUrl = (ort: string, addresse: string) => {
+    const destination = encodeURIComponent(`${ort}, ${addresse}`);
+    return `https://google.com{destination}`;
+  };
+
   return (
     <div className="w-screen min-h-screen landscape:parallax-trainingszeiten portrait:trainingszeiten-portrait pt-20 lg:pt-32 pb-20 text-center">
       <div>
@@ -107,7 +113,30 @@ export default function ZeitenPage() {
                         <th className="py-1.5 pr-4 text-left font-semibold text-white align-top">
                           Adresse
                         </th>
-                        <td className="py-1.5">{t.addresse}</td>
+                        <td className="py-1.5">
+                          <a
+                            href={getGoogleMapsRouteUrl(t.ort, t.addresse)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="Route in Google Maps öffnen"
+                            className="inline-flex items-center gap-1.5 text-lipstick-200 hover:text-white underline decoration-lipstick-200/50 hover:decoration-white transition-colors"
+                          >
+                            <span>{t.addresse}</span>
+                            <svg
+                              xmlns="http://w3.org"
+                              viewBox="0 0 20 20"
+                              fill="currentColor"
+                              className="w-4 h-4 shrink-0"
+                              aria-hidden="true"
+                            >
+                              <path
+                                fillRule="evenodd"
+                                d="M9.69 18.933l.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 00.281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 103 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 002.273 1.765 11.842 11.842 0 00.976.544l.062.029.018.008.006.003zM10 11.25a2.25 2.25 0 100-4.5 2.25 2.25 0 000 4.5z"
+                                clipRule="evenodd"
+                              />
+                            </svg>
+                          </a>
+                        </td>
                       </tr>
                     </tbody>
                   </table>
