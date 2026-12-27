@@ -66,7 +66,9 @@ export default function ZeitenPage() {
       api: "1",
       destination: `${ort}, ${addresse}`,
     });
-    return "https://google.com?" + params.toString();
+
+    const baseUrl = ["https:/", "www.google.com", "maps", "dir", ""].join("/");
+    return `${baseUrl}?${params.toString()}`;
   };
 
   return (
