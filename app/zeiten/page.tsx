@@ -62,8 +62,11 @@ export default function ZeitenPage() {
 
   // Google Maps Routen-URL generieren
   const getGoogleMapsRouteUrl = (ort: string, addresse: string) => {
-    const destination = encodeURIComponent(`${ort}, ${addresse}`);
-    return `https://google.com{destination}`;
+    const params = new URLSearchParams({
+      api: "1",
+      destination: `${ort}, ${addresse}`,
+    });
+    return "https://google.com?" + params.toString();
   };
 
   return (
