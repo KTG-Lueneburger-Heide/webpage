@@ -80,7 +80,7 @@ export default function ZeitenPage() {
                   key={i}
                   className="bg-oxford-blue-900/75 border border-lipstick-200/20 rounded-xl p-5 text-white shadow-lg"
                 >
-                  <div className="flex justify-between items-start gap-2 mb-2">
+                  <div className="flex justify-between items-start gap-2 mb-3">
                     <h4 className="font-bold text-lg text-lipstick-200">
                       {t.trainingstyp}
                     </h4>
@@ -89,20 +89,28 @@ export default function ZeitenPage() {
                     </span>
                   </div>
 
-                  <div className="text-sm space-y-1 text-gray-200">
-                    <p>
-                      <span className="font-semibold text-white">Zeit:</span>{" "}
-                      {t.trainingszeit} Uhr
-                    </p>
-                    <p>
-                      <span className="font-semibold text-white">Ort:</span>{" "}
-                      {t.ort}
-                    </p>
-                    <p>
-                      <span className="font-semibold text-white">Adresse:</span>{" "}
-                      {t.addresse}
-                    </p>
-                  </div>
+                  <table className="w-full text-sm text-gray-200 border-collapse">
+                    <tbody>
+                      <tr className="border-b border-lipstick-200/10">
+                        <th className="py-1.5 pr-4 text-left font-semibold text-white w-24 align-top">
+                          Zeit
+                        </th>
+                        <td className="py-1.5">{t.trainingszeit} Uhr</td>
+                      </tr>
+                      <tr className="border-b border-lipstick-200/10">
+                        <th className="py-1.5 pr-4 text-left font-semibold text-white align-top">
+                          Ort
+                        </th>
+                        <td className="py-1.5">{t.ort}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-1.5 pr-4 text-left font-semibold text-white align-top">
+                          Adresse
+                        </th>
+                        <td className="py-1.5">{t.addresse}</td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               ))}
             </div>
