@@ -2,13 +2,13 @@
   image: /images/people/birgit.kruse.jpg
   text: |
     Trainerin Gerätturnen weiblich
+    - Ernährungsberaterin
     - Cardiofitnesstrainerin
     - Entspannungstrainerin
-    - Ernährungsberaterin
     - Fitnesstrainerin B
   license: A
   teams:
-  - AK 10
+  - Ab AK 10
 
 - name: Annika Rücker
   image: /images/people/anni.ruecker.jpg
@@ -18,7 +18,8 @@
     - Kür modifiziert
   license: B
   teams:
-  - LK
+  - Ab AK 10
+  - Ab LK 2
   - Kür
 
 - name: Lisa Müller
@@ -41,14 +42,13 @@
   - LZ
 
 - name: Bianca Kaisik
+  image: /images/people/placeholder-female-transparent.png
   license: C
   text: |
     Trainerin Gerätturnen weiblich
     - Breitensport "Happy Colors"
-
-  image: /images/people/placeholder-female-transparent.png
-  teams: 
-    - HC
+  teams:
+  - HC
 
 - name: Nora Niblett
   image: /images/people/nora.niblett.jpg
